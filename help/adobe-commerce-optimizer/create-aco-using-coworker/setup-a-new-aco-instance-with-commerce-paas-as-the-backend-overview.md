@@ -9,7 +9,7 @@ topic: Commerce
 role: Admin, User
 level: Intermediate
 doc-type: Technical Video
-duration: 125
+duration: 127
 last-substantial-update: 2026-12-03
 jira: KT-23186
 product_v2:
@@ -58,3 +58,6 @@ Watch the series in order for the full walkthrough, or revisit individual videos
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
 
+## Related videos
+
+* [Prerequisites for a Commerce Optimizer site with PaaS](./setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)

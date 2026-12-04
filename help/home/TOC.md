@@ -41,7 +41,8 @@ author: Russell A.
 + Adobe Commerce Optimizer {#adobe-commerce-optimizer}
     + [Overview](../adobe-commerce-optimizer/overview.md)
     + [Create your first instance of Adobe Commerce Optimizer](../adobe-commerce-optimizer/create-first-instance.md)
-    + [Commerce Optimizer with a Commerce PaaS backend: Overview](../adobe-commerce-optimizer/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
+    + [Commerce Optimizer with a Commerce PaaS backend: Overview](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
+    + [Prerequisites for a Commerce Optimizer site with PaaS](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
     + [Manage Adobe Commerce Optimizer instances](../adobe-commerce-optimizer/managing-instances.md)
     + [Ingest sample data](../adobe-commerce-optimizer/ingest-sample-data.md)
     + [First Query using GraphQL](../adobe-commerce-optimizer/first-query.md)
