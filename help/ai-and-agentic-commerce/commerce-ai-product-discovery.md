@@ -4,7 +4,7 @@ description: Learn how the Commerce catalog agent closes AI visibility gaps, enr
 role: User
 level: Beginner
 doc-type: Value Video
-last-substantial-update: 2026-06-11
+last-substantial-update: 2026-12-04
 jira: KT-21572
 duration: 451
 product_v2:
