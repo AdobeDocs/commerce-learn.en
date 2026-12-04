@@ -1,12 +1,12 @@
 ---
-title: AI product discovery for third-party commerce platforms
+title: AI Product Discovery for Third-Party Commerce Platforms
 description: Learn how Adobe Brand Visibility and Adobe Commerce Optimizer enable merchants to make their storefronts and product catalogs AI-ready without replatforming.
 role: User
 level: Beginner
-doc-type: Value Video
+doc-type: Feature Video
 last-substantial-update: 2026-12-04
-jira: TODO
-duration: TODO
+jira: KT-23349
+duration: 345
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -52,4 +52,4 @@ This video demonstrates the integration between Adobe Brand Visibility and Adobe
 * Generating shopper-centric product names and descriptions through Catalog Enrichment
 * Synchronizing enriched product content back to Salesforce Commerce Cloud and viewing the updated storefront experience
 
->[!VIDEO](VIDEO_URL)
+>[!VIDEO](https://video.tv.adobe.com/v/3509183)

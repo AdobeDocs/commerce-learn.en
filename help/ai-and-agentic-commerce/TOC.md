@@ -11,6 +11,7 @@ breadcrumb-title: AI and Agentic Commerce
 + [Semantic Search](./semantic-search.md)
 + Agentic Commerce {#agentic-commerce}
     + [Product discovery](./commerce-ai-product-discovery.md)
+    + [AI product discovery for third-party commerce platforms](./commerce-ai-product-discovery-third-party-platforms.md)
     + [Agentic Authoring](./agentic-authoring.md)
     + [Agentic Development](./agentic-development.md)
 
