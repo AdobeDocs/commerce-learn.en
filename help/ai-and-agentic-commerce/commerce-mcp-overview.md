@@ -1,6 +1,6 @@
 ---
-title: Commerce MCP overview
-description: Learn how Commerce MCP and Adobe Commerce turn shopping into a conversation, from product discovery to checkout, using AI with full catalog and cart access.
+title: Shopper MCP Server overview
+description: Learn how the Shopper MCP Server and Adobe Commerce turn shopping into a conversation, from product discovery to checkout, using AI with full catalog and cart access.
 role: User
 level: Beginner
 doc-type: Value Video
@@ -17,11 +17,9 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 ---
-# Commerce MCP overview
+# Shopper MCP Server overview
 
-[!BADGE Coming Soon]{type=Informative tooltip="This feature is coming soon and is subject to change."}
-
-The Commerce MCP for Adobe Commerce helps developers build custom agentic experiences from discovery to checkout using real-time commerce data and tools. In this video, a custom AI Assistant uses the Commerce MCP to turn conversations into conversions by understanding shopper intent and delivering relevant product recommendations.
+The Shopper MCP Server for Adobe Commerce helps developers build custom agentic experiences from discovery to checkout using real-time commerce data and tools. In this video, a custom AI Assistant uses the Shopper MCP Server to turn conversations into conversions by understanding shopper intent and delivering relevant product recommendations.
 
 ## Who is this video for?
 
@@ -38,3 +36,7 @@ The Commerce MCP for Adobe Commerce helps developers build custom agentic experi
 * Post-purchase contextual guidance specific to the product purchased
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492285)
+
+## Additional resources
+
+To learn more about the Shopper MCP Server, see the [Shopper MCP Server guide](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview).
