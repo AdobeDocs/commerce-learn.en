@@ -5,13 +5,12 @@ breadcrumb-title: AI and Agentic Commerce
 ---
 
 # AI and Agentic Commerce {#ai-and-agentic-commerce}
-
-+ Commerce MCP {#commerce-mcp}
-    + [Overview](./commerce-mcp-overview.md)
+    
 + [Semantic Search](./semantic-search.md)
 + Agentic Commerce {#agentic-commerce}
     + [Product discovery](./commerce-ai-product-discovery.md)
     + [AI product discovery for third-party commerce platforms](./commerce-ai-product-discovery-third-party-platforms.md)
+    + [Shopper MCP](./commerce-mcp-overview.md)
     + [Agentic Authoring](./agentic-authoring.md)
     + [Agentic Development](./agentic-development.md)
 
