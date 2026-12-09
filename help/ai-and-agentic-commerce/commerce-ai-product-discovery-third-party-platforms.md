@@ -56,4 +56,4 @@ This video demonstrates the integration between Adobe Brand Visibility and Adobe
 
 ## Additional resources
 
-To learn more about how to connect your commerce catalog to Adobe Brand Visibility, see the[Integrate commerce catalogs with Adobe Brand Visibility guide](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview).
+To learn more about how to connect your commerce catalog to Adobe Brand Visibility, see the [Integrate commerce catalogs with Adobe Brand Visibility guide](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview).
