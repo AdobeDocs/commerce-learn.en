@@ -44,6 +44,7 @@ author: Russell A.
     + [Commerce Optimizer with a Commerce PaaS backend: Overview](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
     + [Prerequisites for a Commerce Optimizer site with PaaS](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
     + [Connection details for Commerce Optimizer with PaaS](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
+    + [Install the Commerce Optimizer connector and verify sync](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-commerce-connector-install-enable-integration-and-initial-sync-and-verify-the-sync.md)
     + [Manage Adobe Commerce Optimizer instances](../adobe-commerce-optimizer/managing-instances.md)
     + [Ingest sample data](../adobe-commerce-optimizer/ingest-sample-data.md)
     + [First Query using GraphQL](../adobe-commerce-optimizer/first-query.md)
