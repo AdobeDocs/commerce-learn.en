@@ -57,3 +57,6 @@ As shoppers increasingly turn to AI surfaces like ChatGPT and Gemini to discover
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492287)
 
+## Additional resources
+
+To learn more about how to improve how AI agents access, understand, and match products to shopper intent, see the [AI Product Discovery guide](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview).
