@@ -19,8 +19,6 @@ level_v2:
 ---
 # Agentic Authoring
 
-[!BADGE Coming Soon]{type=Informative tooltip="This feature is coming soon and is subject to change."}
-
 Experience Workspace is the agentic authoring environment that gives marketers and developers a unified surface — file structure, page content, metadata, and live preview — all in one place. Its AI authoring assistant runs on MCP. It connects directly to your product catalog and brand content so you can describe what you want to build and watch it appear, without switching tabs, copy-pasting, or filing tickets.
 
 ## Who is this video for?
